@@ -1,0 +1,22 @@
+# --- Base bruta DB1C (US DOT/BTS) — NUNCA versionar ---
+# ~5,7 GB de zips mensais. Redistribuir viola a origem; baixe do BTS (ver README §3).
+DB1C/
+
+# --- Dados intermediários (parquets mensais) — NÃO versionar ---
+# Pesados (~360 MB) e regeneráveis pela fase 1 a partir de DB1C/.
+dados/processado/
+
+# --- Ambiente / caches ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# --- Config local do Claude Code (não faz parte do projeto) ---
+.claude/
+
+# --- SO ---
+.DS_Store
+Thumbs.db

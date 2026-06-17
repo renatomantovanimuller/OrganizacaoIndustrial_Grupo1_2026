@@ -1,0 +1,8 @@
+ordem,etapa,bilhetes_restantes,corte_absoluto,corte_pct_etapa,restante_pct_bruto
+0,bruto,103334143,0,0.0,100.0
+1,cupons==1,33099071,70235072,67.9689,32.0311
+2,trip_break=='X',33099071,0,0.0,32.0311
+3,conus_od,30783356,2315715,6.9963,29.7901
+4,preco_nao_nulo,30779983,3373,0.011,29.7868
+5,tarifa_positiva,27658986,3120997,10.1397,26.7666
+6,janela_valida,27658986,0,0.0,26.7666
